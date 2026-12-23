@@ -1,0 +1,35 @@
+docs/tasks/ui-example-screenshot.md
+  4f8389868c883dd7 1-8
+README.md
+  4f8389868c883dd7 52-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "b14dd43e0fb6f5c13d30b495a004dee0df71d851",
+  "prompts": {
+    "4f8389868c883dd7": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "0bc0bd74-1117-4a74-8691-da0b154497bc",
+        "model": "deepseek-flash"
+      },
+      "human_author": "tinycat",
+      "messages": [],
+      "total_additions": 12,
+      "total_deletions": 0,
+      "accepted_lines": 12,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "README.md": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "docs/tasks/ui-example-screenshot.md": {
+          "additions": 8,
+          "accepted_lines": 8
+        }
+      }
+    }
+  }
+}
