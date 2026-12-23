@@ -1,0 +1,31 @@
+# 开发工作区
+.worktrees/
+
+# 构建产物与缓存
+dist/
+build/
+target/
+node_modules/
+__pycache__/
+.cache/
+.pytest_cache/
+*.py[cod]
+
+# 虚拟环境
+venv
+.venv
+
+# 本地配置与密钥
+.env
+.env.local
+*.pem
+*.key
+secrets/
+
+# 工具索引与日志
+.codegraph/
+*.log
+.tmp/
+
+# 系统文件
+.DS_Store

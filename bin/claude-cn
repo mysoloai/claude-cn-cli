@@ -1,0 +1,13 @@
+#!/usr/bin/env python3
+"""Management CLI for claude-cn-cli (config / translate / doctor / proxy)."""
+import os
+import sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))
+if ROOT not in sys.path:
+    sys.path.insert(0, ROOT)
+
+from backend.cli import main_admin  # noqa: E402
+
+if __name__ == "__main__":
+    raise SystemExit(main_admin())
