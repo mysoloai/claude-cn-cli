@@ -1,0 +1,93 @@
+docs/design/0003-interactive-tool-translation/requirements.md
+  c3cddfc65333e078 9,25
+tests/test_translator.py
+  c3cddfc65333e078 227-245
+backend/tool_inputs.py
+  c3cddfc65333e078 15
+AGENTS.md
+  c3cddfc65333e078 46
+docs/lessons/README.md
+  c3cddfc65333e078 22
+tests/test_tool_inputs.py
+  c3cddfc65333e078 126-153,192
+README.md
+  c3cddfc65333e078 205,218
+docs/lessons/tool-input-translation.md
+  c3cddfc65333e078 1-7
+docs/architecture/README.md
+  c3cddfc65333e078 85,96
+docs/tasks/interactive-tool-translation.md
+  c3cddfc65333e078 6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "5e23c0fd94382c95e25f8880530a8a0f5a718cff",
+  "prompts": {
+    "c3cddfc65333e078": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "06af6e88-c7eb-4ea2-8c25-b7286f5d562e",
+        "model": "deepseek-flash"
+      },
+      "human_author": "tinycat",
+      "messages": [],
+      "total_additions": 65,
+      "total_deletions": 19,
+      "accepted_lines": 65,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "docs/architecture/README.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "docs/tasks/interactive-tool-translation.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "tests/test_translator.py": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "docs/lessons/README.md": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "docs/design/0003-interactive-tool-translation/requirements.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "AGENTS.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "README.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "backend/tool_inputs.py": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "docs/lessons/tool-input-translation.md": {
+          "additions": 7,
+          "accepted_lines": 7
+        },
+        "tests/test_tool_inputs.py": {
+          "additions": 29,
+          "deletions": 1,
+          "accepted_lines": 29
+        },
+        "backend/translator.py": {
+          "deletions": 9
+        }
+      }
+    }
+  }
+}
