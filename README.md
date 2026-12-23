@@ -4,7 +4,7 @@
 >
 > English: A transparent wrapper around the original Claude Code CLI that translates Chinese prompts into English for the model and translates English replies back into Chinese for you — without modifying Claude Code.
 
-默认使用 **DeepSeek**（`deepseek-chat`）做翻译；可切换 OpenAI、Anthropic、OpenRouter、Ollama 或任意 OpenAI / Anthropic 兼容模型。零第三方依赖（Python 3.10+ 标准库），底层 `claude` 升级后无需改本项目。
+默认使用 **DeepSeek**（`deepseek-chat`）做翻译；可切换 **硅基流动 SiliconFlow**、OpenAI、Anthropic、OpenRouter、Ollama 或任意 OpenAI / Anthropic 兼容模型。零第三方依赖（Python 3.10+ 标准库），底层 `claude` 升级后无需改本项目。
 
 ## 它怎么工作
 
@@ -79,6 +79,7 @@ claude-cn config path                 # 配置文件路径
 
 # 内置 provider 预设
 claude-cn config set provider deepseek    # 默认：OpenAI 兼容，deepseek-chat，需要 DEEPSEEK_API_KEY
+claude-cn config set provider siliconflow # 硅基流动：默认 Qwen/Qwen2.5-7B-Instruct，需要 SILICONFLOW_API_KEY
 claude-cn config set provider openai      # 默认 gpt-4o-mini，需要 OPENAI_API_KEY
 claude-cn config set provider openrouter  # 默认 deepseek/deepseek-chat，需要 OPENROUTER_API_KEY
 claude-cn config set provider anthropic   # 默认 claude-haiku-5-5，需要 ANTHROPIC_API_KEY
@@ -111,11 +112,25 @@ CLAUDE_CN_DISABLE=1 claude-cn-cli      # 完全透传，等同原版 claude
 | provider | 协议 | 默认 base_url | 默认 model | 默认凭证环境变量 |
 |---|---|---|---|---|
 | `deepseek`（默认） | openai | `https://api.deepseek.com/v1` | `deepseek-chat` | `DEEPSEEK_API_KEY` |
+| `siliconflow` | openai | `https://api.siliconflow.cn/v1` | `Qwen/Qwen2.5-7B-Instruct` | `SILICONFLOW_API_KEY` |
 | `openai` | openai | `https://api.openai.com/v1` | `gpt-4o-mini` | `OPENAI_API_KEY` |
 | `openrouter` | openai | `https://openrouter.ai/api/v1` | `deepseek/deepseek-chat` | `OPENROUTER_API_KEY` |
 | `anthropic` | anthropic | `https://api.anthropic.com` | `claude-haiku-5-5` | `ANTHROPIC_API_KEY` |
 | `ollama` | openai | `http://127.0.0.1:11434/v1` | `qwen2.5:7b` | 无需 |
 | `custom` | openai / anthropic | 需自行设置 | 需自行设置 | `api_key_env` 指定；无鉴权可 `auth_header none` |
+
+- 硅基流动 SiliconFlow（OpenAI 兼容，国内站 `https://api.siliconflow.cn/v1`；国际站为 `https://api.siliconflow.com/v1`）：
+
+  ```bash
+  export SILICONFLOW_API_KEY=sk-...
+  claude-cn config set provider siliconflow
+  # 默认模型 Qwen/Qwen2.5-7B-Instruct；可换成任意 SiliconFlow 可用模型（区分大小写）
+  claude-cn config set model deepseek-ai/DeepSeek-V3
+  # 国际站账号：claude-cn config set base_url https://api.siliconflow.com/v1
+  claude-cn doctor
+  ```
+
+  SiliconFlow 模型 ID 区分大小写，可用 `GET https://api.siliconflow.cn/v1/models?sub_type=chat` 查看当前可用列表；免费模型及额度以 SiliconFlow 控制台为准。
 
 - 本地 Ollama：
 
@@ -248,7 +263,7 @@ tail -n 5 ~/.cache/claude-cn-cli/events.jsonl             # 每次 input/output_
 
 ```bash
 bash scripts/regression.sh                          # 编译 + 单测 + diff 检查
-python3 -m unittest discover -s tests -v            # 仅单测（144 用例）
+python3 -m unittest discover -s tests -v            # 仅单测（145 用例）
 python3 bin/claude-cn doctor                        # 实测翻译连通性
 ```
 

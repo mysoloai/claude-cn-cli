@@ -2,7 +2,7 @@
 
 ## 定位
 
-透明包装 Claude Code 原始 CLI：用户中文输入自动译英、英文输出自动译中；默认 DeepSeek（`deepseek-chat`），可切换任意 OpenAI / Anthropic 兼容模型。
+透明包装 Claude Code 原始 CLI：用户中文输入自动译英、英文输出自动译中；默认 DeepSeek（`deepseek-chat`），可切换硅基流动 SiliconFlow 及任意 OpenAI / Anthropic 兼容模型。
 
 - 技术栈：Python 3 标准库 CLI + 本地 HTTP/SSE 代理，无第三方依赖
 - 入口：`bin/claude-cn-cli`（透明包装）、`bin/claude-cn`（管理配置/测试）
@@ -34,7 +34,7 @@
 | `backend/statusline.py` | statusLine 徽标格式化 + 用户原 statusLine 命令串接（`--wrap-b64`） |
 | `backend/dashboard.py` | 本地回环实时看板（单页 HTML + `/api/events` 增量读取） |
 | `backend/cli.py` + `bin/` | 透明包装入口 `claude-cn-cli`；管理入口 `claude-cn`（config/translate/doctor/proxy/statusline/dashboard） |
-| `tests/` | 离线单测 144 用例（mock upstream + fake translator） |
+| `tests/` | 离线单测 145 用例（mock upstream + fake translator） |
 
 ## 开发与自测
 
