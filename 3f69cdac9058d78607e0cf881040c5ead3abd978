@@ -1,0 +1,44 @@
+tests/test_dashboard.py
+  c3cddfc65333e078 163,165,167,169-181,190-198,200-202
+backend/dashboard.py
+  c3cddfc65333e078 501-506,509,518,520-522,527-536,598,602,604,616,618-624
+tests/test_proxy.py
+  c3cddfc65333e078 371-376,379,401-403,411-414
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "3f69cdac9058d78607e0cf881040c5ead3abd978",
+  "prompts": {
+    "c3cddfc65333e078": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "06af6e88-c7eb-4ea2-8c25-b7286f5d562e",
+        "model": "deepseek-flash"
+      },
+      "human_author": "tinycat",
+      "messages": [],
+      "total_additions": 75,
+      "total_deletions": 13,
+      "accepted_lines": 75,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "tests/test_proxy.py": {
+          "additions": 14,
+          "deletions": 2,
+          "accepted_lines": 14
+        },
+        "backend/dashboard.py": {
+          "additions": 32,
+          "deletions": 8,
+          "accepted_lines": 32
+        },
+        "tests/test_dashboard.py": {
+          "additions": 29,
+          "deletions": 3,
+          "accepted_lines": 29
+        }
+      }
+    }
+  }
+}
