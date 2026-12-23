@@ -1,0 +1,129 @@
+backend/cli.py
+  c3cddfc65333e078 305
+.env.example
+  c3cddfc65333e078 15
+backend/launcher.py
+  c3cddfc65333e078 222
+tests/test_launcher.py
+  c3cddfc65333e078 144-151
+backend/proxy.py
+  c3cddfc65333e078 69-75,79,81-89,107,351-354
+docs/architecture/README.md
+  c3cddfc65333e078 53-54
+AGENTS.md
+  c3cddfc65333e078 45,73
+backend/statusline.py
+  c3cddfc65333e078 9,15-17,24-25
+docs/tasks/translation-visibility.md
+  c3cddfc65333e078 9
+backend/config.py
+  c3cddfc65333e078 163-171
+README.md
+  c3cddfc65333e078 66,213
+backend/events.py
+  c3cddfc65333e078 148-156
+tests/test_proxy.py
+  c3cddfc65333e078 390-402
+backend/dashboard.py
+  c3cddfc65333e078 502-507,526-530,532-536,559-560
+tests/test_dashboard.py
+  c3cddfc65333e078 1,133-159
+tests/test_statusline.py
+  c3cddfc65333e078 9,78,82,87-93
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "3b5178f0b254e532cbcd2bcb359db95396af92c8",
+  "prompts": {
+    "c3cddfc65333e078": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "06af6e88-c7eb-4ea2-8c25-b7286f5d562e",
+        "model": "deepseek-flash"
+      },
+      "human_author": "tinycat",
+      "messages": [],
+      "total_additions": 135,
+      "total_deletions": 24,
+      "accepted_lines": 135,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "backend/statusline.py": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "docs/tasks/translation-visibility.md": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "backend/dashboard.py": {
+          "additions": 19,
+          "accepted_lines": 19
+        },
+        "tests/test_launcher.py": {
+          "additions": 8,
+          "accepted_lines": 8
+        },
+        "backend/config.py": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "backend/cli.py": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "backend/launcher.py": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "docs/architecture/README.md": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        "backend/proxy.py": {
+          "additions": 22,
+          "deletions": 12,
+          "accepted_lines": 22
+        },
+        "backend/events.py": {
+          "additions": 9,
+          "deletions": 2,
+          "accepted_lines": 9
+        },
+        "AGENTS.md": {
+          "additions": 2,
+          "deletions": 2,
+          "accepted_lines": 2
+        },
+        "README.md": {
+          "additions": 2,
+          "deletions": 1,
+          "accepted_lines": 2
+        },
+        ".env.example": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "tests/test_dashboard.py": {
+          "additions": 29,
+          "accepted_lines": 29
+        },
+        "tests/test_proxy.py": {
+          "additions": 13,
+          "accepted_lines": 13
+        },
+        "tests/test_statusline.py": {
+          "additions": 10,
+          "deletions": 2,
+          "accepted_lines": 10
+        }
+      }
+    }
+  }
+}
