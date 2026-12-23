@@ -1,0 +1,183 @@
+backend/request_transformer.py
+  c3cddfc65333e078 11-14,19,22-23,25-26,36,42,50-53,55,60-62,74,76,80,87-91,98-99,101-112,114,117-137
+tests/test_proxy.py
+  c3cddfc65333e078 2,6,16,70,74,81,333-361,370,372-389
+README.md
+  c3cddfc65333e078 34-74,157-158,193-194,206,212
+tests/test_launcher.py
+  c3cddfc65333e078 21-22,86-130,144-152
+.env.example
+  c3cddfc65333e078 14
+backend/dashboard.py
+  c3cddfc65333e078 1-583
+docs/design/0002-translation-visibility/requirements.md
+  c3cddfc65333e078 1-29
+AGENTS.md
+  c3cddfc65333e078 41-45,73,83-84,90-92
+docs/architecture/README.md
+  c3cddfc65333e078 15-18,34-39,42-45,48-53,59-63
+tests/test_dashboard.py
+  c3cddfc65333e078 1-134
+backend/cli.py
+  c3cddfc65333e078 10,15-16,21,296-311,321,333,337-338,340-349,384-393
+tests/test_events.py
+  c3cddfc65333e078 1-166
+tests/test_streaming.py
+  c3cddfc65333e078 2,4,8,13,17,153-234
+backend/__init__.py
+  c3cddfc65333e078 3
+backend/launcher.py
+  c3cddfc65333e078 9,15,61-89,184-187,213-225,227-231,243,246,251-254,259,291-292
+tests/test_request_transformer.py
+  c3cddfc65333e078 1-2,4,8,137-219
+docs/tasks/translation-visibility.md
+  c3cddfc65333e078 1-9
+tests/test_statusline.py
+  c3cddfc65333e078 1-249
+backend/statusline.py
+  c3cddfc65333e078 1-142
+backend/streaming.py
+  c3cddfc65333e078 39,46-47,63-66,71,95,118,131,134-151,178,182,188-198
+backend/proxy.py
+  c3cddfc65333e078 43-52,69-86,91-94,101-103,124,134,335-337,347-350,419,431
+tests/test_cli.py
+  c3cddfc65333e078 49,53-54
+backend/config.py
+  c3cddfc65333e078 149-162,468-507,509-549,551,599-603,608-610,613-622,649-652,662-665,668
+backend/events.py
+  c3cddfc65333e078 1-312
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "79a1b5f4f9f735a3c975213fb745594dc7c02201",
+  "prompts": {
+    "c3cddfc65333e078": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "06af6e88-c7eb-4ea2-8c25-b7286f5d562e",
+        "model": "deepseek-flash"
+      },
+      "human_author": "tinycat",
+      "messages": [],
+      "total_additions": 2411,
+      "total_deletions": 63,
+      "accepted_lines": 2390,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "backend/launcher.py": {
+          "additions": 64,
+          "deletions": 3,
+          "accepted_lines": 64
+        },
+        "backend/cli.py": {
+          "additions": 45,
+          "deletions": 1,
+          "accepted_lines": 45
+        },
+        "tests/test_launcher.py": {
+          "additions": 56,
+          "accepted_lines": 56
+        },
+        "backend/events.py": {
+          "additions": 312,
+          "accepted_lines": 312
+        },
+        "tests/test_statusline.py": {
+          "additions": 251,
+          "deletions": 2,
+          "accepted_lines": 249
+        },
+        "backend/dashboard.py": {
+          "additions": 584,
+          "deletions": 1,
+          "accepted_lines": 583
+        },
+        "backend/statusline.py": {
+          "additions": 148,
+          "deletions": 6,
+          "accepted_lines": 142
+        },
+        "backend/request_transformer.py": {
+          "additions": 64,
+          "deletions": 10,
+          "accepted_lines": 64
+        },
+        "docs/design/0002-translation-visibility/requirements.md": {
+          "additions": 29,
+          "accepted_lines": 29
+        },
+        "tests/test_streaming.py": {
+          "additions": 89,
+          "deletions": 2,
+          "accepted_lines": 89
+        },
+        "backend/proxy.py": {
+          "additions": 50,
+          "deletions": 9,
+          "accepted_lines": 46
+        },
+        "tests/test_request_transformer.py": {
+          "additions": 94,
+          "deletions": 5,
+          "accepted_lines": 89
+        },
+        "docs/architecture/README.md": {
+          "additions": 26,
+          "deletions": 6,
+          "accepted_lines": 26
+        },
+        "backend/streaming.py": {
+          "additions": 43,
+          "accepted_lines": 43
+        },
+        "tests/test_proxy.py": {
+          "additions": 58,
+          "deletions": 5,
+          "accepted_lines": 56
+        },
+        "tests/test_cli.py": {
+          "additions": 3,
+          "deletions": 1,
+          "accepted_lines": 3
+        },
+        "AGENTS.md": {
+          "additions": 11,
+          "deletions": 3,
+          "accepted_lines": 11
+        },
+        "docs/tasks/translation-visibility.md": {
+          "additions": 9,
+          "accepted_lines": 9
+        },
+        "backend/__init__.py": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "README.md": {
+          "additions": 48,
+          "deletions": 2,
+          "accepted_lines": 47
+        },
+        ".env.example": {
+          "additions": 1,
+          "accepted_lines": 1
+        },
+        "backend/config.py": {
+          "additions": 125,
+          "deletions": 6,
+          "accepted_lines": 125
+        },
+        "tests/test_dashboard.py": {
+          "additions": 134,
+          "accepted_lines": 134
+        },
+        "tests/test_events.py": {
+          "additions": 166,
+          "accepted_lines": 166
+        }
+      }
+    }
+  }
+}
