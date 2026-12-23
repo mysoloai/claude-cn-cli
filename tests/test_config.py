@@ -51,6 +51,35 @@ class ConfigTest(unittest.TestCase):
         cfg = config.load_effective_config(env=self.env)
         self.assertEqual(cfg["translator"]["model"], "deepseek-reasoner")
 
+    def test_siliconflow_preset(self):
+        self.write_config({"translator": {"provider": "siliconflow"}})
+        cfg = config.load_effective_config(env=self.env)
+        t = cfg["translator"]
+        self.assertEqual(t["provider"], "siliconflow")
+        self.assertEqual(t["model"], "Qwen/Qwen2.5-7B-Instruct")
+        self.assertEqual(t["api_style"], "openai")
+        self.assertEqual(t["base_url"], "https://api.siliconflow.cn/v1")
+        self.assertEqual(t["api_key_env"], "SILICONFLOW_API_KEY")
+        self.assertEqual(t["auth_header"], "bearer")
+        self.assertIn("siliconflow:Qwen/Qwen2.5-7B-Instruct:", t["namespace"])
+        self.assertEqual(
+            config.resolve_api_key(t, env=dict(self.env, SILICONFLOW_API_KEY="sf-key")),
+            "sf-key",
+        )
+        # Model and international base_url are user-overridable.
+        self.write_config(
+            {
+                "translator": {
+                    "provider": "siliconflow",
+                    "model": "deepseek-ai/DeepSeek-V3",
+                    "base_url": "https://api.siliconflow.com/v1",
+                }
+            }
+        )
+        cfg = config.load_effective_config(env=self.env)
+        self.assertEqual(cfg["translator"]["model"], "deepseek-ai/DeepSeek-V3")
+        self.assertEqual(cfg["translator"]["base_url"], "https://api.siliconflow.com/v1")
+
     def test_env_provider_switch_clears_stale_file_overrides(self):
         self.write_config({"translator": {"provider": "openai", "model": "custom-model", "base_url": "http://x"}})
         env = dict(self.env, CLAUDE_CN_PROVIDER="deepseek")

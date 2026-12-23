@@ -45,6 +45,13 @@ PRESETS: dict[str, dict[str, str]] = {
         "api_key_env": "OPENROUTER_API_KEY",
         "auth_header": "bearer",
     },
+    "siliconflow": {
+        "api_style": "openai",
+        "base_url": "https://api.siliconflow.cn/v1",
+        "model": "Qwen/Qwen2.5-7B-Instruct",
+        "api_key_env": "SILICONFLOW_API_KEY",
+        "auth_header": "bearer",
+    },
     "anthropic": {
         "api_style": "anthropic",
         "base_url": "https://api.anthropic.com",

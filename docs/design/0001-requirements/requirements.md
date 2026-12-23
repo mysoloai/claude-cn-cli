@@ -19,7 +19,7 @@
   1. 启动本地 HTTP 代理，原版 `claude` 二进制不变，只通过 `--settings` 注入 `env.ANTHROPIC_BASE_URL` 指向代理。
   2. 请求 `POST /v1/messages`（主对话、stream=true）：用户中文文本块译成英文；历史 assistant 中文译文块按反向缓存还原为原始英文；wrapper/代码围栏/工具块/system/tools 不动。
   3. 响应 SSE：assistant 文本增量按段落/句子分块英译中并流式回传；代码围栏、tool_use、thinking、非文本事件原样透传；记录完整块的原始英文↔中文反向映射。
-  4. 默认翻译器 DeepSeek（`https://api.deepseek.com/v1`，`deepseek-chat`，OpenAI 兼容协议）；支持切换预设与任意 OpenAI/Anthropic 兼容端点。
+  4. 默认翻译器 DeepSeek（`https://api.deepseek.com/v1`，`deepseek-chat`，OpenAI 兼容协议）；支持切换预设（DeepSeek / SiliconFlow / OpenAI / Anthropic / OpenRouter / Ollama）与任意 OpenAI/Anthropic 兼容端点。
 - 输出：原版 claude 的表现 + 中文用户输入/中文回答；原版 claude 能升级即用。
 - 何时算「能用」：`claude-cn-cli -p` 中文提问得到中文回答且代码原样保留；英文输出经代理译成中文并落反向缓存；`--resume` 两轮对话上下文衔接正常；单元/回归测试通过。
 

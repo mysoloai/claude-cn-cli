@@ -46,7 +46,7 @@ class CliTest(unittest.TestCase):
     def test_version_and_help(self):
         r = self.run_admin(["--version"])
         self.assertEqual(r.returncode, 0)
-        self.assertIn("claude-cn-cli 0.3.1", r.stdout)
+        self.assertIn("claude-cn-cli 0.4.0", r.stdout)
         r = self.run_admin(["--help"])
         self.assertEqual(r.returncode, 0)
         self.assertIn("config", r.stdout)
