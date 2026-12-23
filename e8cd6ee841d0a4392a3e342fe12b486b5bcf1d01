@@ -1,0 +1,102 @@
+tests/test_tool_inputs.py
+  c3cddfc65333e078 1-179
+backend/__init__.py
+  c3cddfc65333e078 3
+docs/architecture/README.md
+  c3cddfc65333e078 12-13,85-87,96
+tests/test_streaming.py
+  c3cddfc65333e078 237-365
+backend/text_utils.py
+  c3cddfc65333e078 8-9,49-55,57-59,69,71-76
+README.md
+  c3cddfc65333e078 28,200-201,214
+docs/tasks/interactive-tool-translation.md
+  c3cddfc65333e078 1-6
+docs/design/0003-interactive-tool-translation/requirements.md
+  c3cddfc65333e078 1-27
+AGENTS.md
+  c3cddfc65333e078 34-35,46,94-95
+tests/test_cli.py
+  c3cddfc65333e078 49
+tests/test_text_utils.py
+  c3cddfc65333e078 37-40
+tests/test_translator.py
+  c3cddfc65333e078 181-227,256-277
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "e8cd6ee841d0a4392a3e342fe12b486b5bcf1d01",
+  "prompts": {
+    "c3cddfc65333e078": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "06af6e88-c7eb-4ea2-8c25-b7286f5d562e",
+        "model": "deepseek-flash"
+      },
+      "human_author": "tinycat",
+      "messages": [],
+      "total_additions": 454,
+      "total_deletions": 14,
+      "accepted_lines": 453,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "backend/__init__.py": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "tests/test_tool_inputs.py": {
+          "additions": 179,
+          "accepted_lines": 179
+        },
+        "tests/test_text_utils.py": {
+          "additions": 4,
+          "accepted_lines": 4
+        },
+        "tests/test_cli.py": {
+          "additions": 1,
+          "deletions": 1,
+          "accepted_lines": 1
+        },
+        "backend/text_utils.py": {
+          "additions": 19,
+          "deletions": 4,
+          "accepted_lines": 19
+        },
+        "docs/design/0003-interactive-tool-translation/requirements.md": {
+          "additions": 27,
+          "accepted_lines": 27
+        },
+        "docs/architecture/README.md": {
+          "additions": 6,
+          "deletions": 2,
+          "accepted_lines": 6
+        },
+        "tests/test_translator.py": {
+          "additions": 73,
+          "deletions": 1,
+          "accepted_lines": 72
+        },
+        "AGENTS.md": {
+          "additions": 5,
+          "deletions": 2,
+          "accepted_lines": 5
+        },
+        "docs/tasks/interactive-tool-translation.md": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "README.md": {
+          "additions": 4,
+          "deletions": 3,
+          "accepted_lines": 4
+        },
+        "tests/test_streaming.py": {
+          "additions": 129,
+          "accepted_lines": 129
+        }
+      }
+    }
+  }
+}

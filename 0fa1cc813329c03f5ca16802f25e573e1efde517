@@ -1,0 +1,61 @@
+backend/cache.py
+  c3cddfc65333e078 5,40,47-50
+backend/cli.py
+  c3cddfc65333e078 284-289
+backend/config.py
+  c3cddfc65333e078 18,398-419,450,476-478
+backend/launcher.py
+  c3cddfc65333e078 65-73,84-85,102-105,171-176
+backend/logging_utils.py
+  c3cddfc65333e078 5,21-24
+tests/test_config.py
+  c3cddfc65333e078 137-148
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.8-ntes.10",
+  "base_commit_sha": "0fa1cc813329c03f5ca16802f25e573e1efde517",
+  "prompts": {
+    "c3cddfc65333e078": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "06af6e88-c7eb-4ea2-8c25-b7286f5d562e",
+        "model": "deepseek-flash"
+      },
+      "human_author": "tinycat",
+      "messages": [],
+      "total_additions": 78,
+      "total_deletions": 6,
+      "accepted_lines": 78,
+      "overriden_lines": 0,
+      "per_file_stats": {
+        "backend/logging_utils.py": {
+          "additions": 5,
+          "accepted_lines": 5
+        },
+        "backend/cache.py": {
+          "additions": 6,
+          "deletions": 1,
+          "accepted_lines": 6
+        },
+        "tests/test_config.py": {
+          "additions": 12,
+          "accepted_lines": 12
+        },
+        "backend/config.py": {
+          "additions": 28,
+          "accepted_lines": 28
+        },
+        "backend/cli.py": {
+          "additions": 6,
+          "accepted_lines": 6
+        },
+        "backend/launcher.py": {
+          "additions": 21,
+          "deletions": 5,
+          "accepted_lines": 21
+        }
+      }
+    }
+  }
+}
